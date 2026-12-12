@@ -1,3 +1,11 @@
+> [!WARNING]
+> **This repository is outdated and no longer maintained.**
+>
+> Development has been split into two new repositories:
+>
+> * **[sumi-dnd-ingest](https://github.com/tristan-bonaobra/sumi-dnd-ingest)** — Backend
+> * **[sumi-dnd-cli](https://github.com/tristan-bonaobra/sumi-dnd-cli)** — Frontend
+
 # Links
 
 [Canva PDF binaries](https://drive.google.com/drive/folders/1zZixfmZYeETFU3_8plNsSCOCGb-4USUY?usp=sharing)
